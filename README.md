@@ -5,6 +5,7 @@ Retail individual ShopEZ is your one-stop destination for effortless online shop
 ---
 
 ## 🔗 Project Links
+- **Live Website (Vercel):** [https://shopez-application.vercel.app/](https://shopez-application.vercel.app/)
 - **Backend API (Render):** [https://shopez-application.onrender.com](https://shopez-application.onrender.com)
 - **GitHub Repository:** [https://github.com/manasha2007/Shopez-Application](https://github.com/manasha2007/Shopez-Application)
 
