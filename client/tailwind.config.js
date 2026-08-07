@@ -7,12 +7,14 @@ export default {
   theme: {
     extend: {
       colors: {
-        'charcoal': '#4A4A4A',
-        'cool-gray': '#CBCBCB',
-        'soft-ivory': '#FFFFE3',
-        'slate-blue': '#6D8196',
-        'bg-dark': '#121418',
-        'bg-mid': '#1E2228',
+        'charcoal': '#1E1E1E',
+        'cool-gray': '#9C9C9C',
+        'soft-ivory': '#F5F5F5',
+        'slate-blue': '#C47B4D',
+        'bg-dark': '#121212',
+        'bg-mid': '#1E1E1E',
+        'warm-gold': '#B36C40',
+        'soft-cream': '#E2C1A8',
       },
       fontFamily: {
         sans: ['"Plus Jakarta Sans"', 'sans-serif'],

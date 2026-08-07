@@ -6,15 +6,17 @@
 
 /* ─── BASE TOKENS ─────────────────────────────────────────────── */
 :root {
-  --bg-dark:          #121418;
-  --bg-mid:           #1E2228;
-  --charcoal:         #4A4A4A;
-  --cool-gray:        #CBCBCB;
-  --soft-ivory:       #FFFFE3;
-  --slate-blue:       #6D8196;
-  --slate-hover:      #5A6D82;
-  --glass-border:     rgba(203,203,203,0.18);
-  --glass-border-iv:  rgba(255,255,227,0.22);
+  --bg-dark:          #121212;
+  --bg-mid:           #1E1E1E;
+  --charcoal:         #1E1E1E;
+  --cool-gray:        #9C9C9C;
+  --soft-ivory:       #F5F5F5;
+  --slate-blue:       #C47B4D;
+  --slate-hover:      #B36C40;
+  --soft-cream:       #E2C1A8;
+  --warm-gold:        #B36C40;
+  --glass-border:     rgba(156,156,156,0.18);
+  --glass-border-iv:  rgba(245,245,245,0.22);
   --glass-shadow:     0 24px 48px rgba(0,0,0,0.55);
 }
 
@@ -27,8 +29,8 @@ body {
   font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
   background-color: var(--bg-dark);
   background-image:
-    radial-gradient(ellipse at 0% 0%,   rgba(109,129,150,0.18) 0px, transparent 55%),
-    radial-gradient(ellipse at 100% 100%, rgba(255,255,227,0.07) 0px, transparent 55%);
+    radial-gradient(ellipse at 0% 0%,   rgba(196,123,77,0.18) 0px, transparent 55%),
+    radial-gradient(ellipse at 100% 100%, rgba(245,245,245,0.07) 0px, transparent 55%);
   background-attachment: fixed;
   color: var(--cool-gray);
   min-height: 100vh;
@@ -93,8 +95,8 @@ body {
   /* ── BUTTONS ──────────────────────────────────────────────────── */
   .btn-ivory {
     @apply inline-flex items-center justify-center gap-2 font-bold cursor-pointer transition-all duration-200;
-    background: var(--soft-ivory);
-    color: #121418;
+    background: var(--soft-cream);
+    color: #121212;
     border: none;
     padding: 12px 26px;
     border-radius: 12px;
@@ -102,14 +104,14 @@ body {
   .btn-ivory:hover {
     background: #ffffff;
     transform: translateY(-2px);
-    box-shadow: 0 8px 24px rgba(255,255,227,0.35);
+    box-shadow: 0 8px 24px rgba(226,193,168,0.35);
   }
   .btn-ivory:active { transform: translateY(0); }
 
   .btn-slate {
     @apply inline-flex items-center justify-center gap-2 font-semibold cursor-pointer transition-all duration-200;
     background: var(--slate-blue);
-    color: #ffffff;
+    color: #121212;
     border: none;
     padding: 12px 26px;
     border-radius: 12px;
@@ -117,7 +119,7 @@ body {
   .btn-slate:hover {
     background: var(--slate-hover);
     transform: translateY(-2px);
-    box-shadow: 0 8px 24px rgba(109,129,150,0.40);
+    box-shadow: 0 8px 24px rgba(196,123,77,0.40);
   }
 
   .btn-glass {
